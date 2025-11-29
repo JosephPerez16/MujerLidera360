@@ -1,0 +1,152 @@
+/* GENERAL */
+body {
+  background: #f7f2f5;
+  font-family: Arial, sans-serif;
+  color: #333;
+  padding-top: 120px;
+}
+
+/* HERO */
+.qs-hero {
+  background: linear-gradient(135deg, #f7f2f5, #e6e0e8); /* fondo uniforme y suave */
+  color: #bf208a; /* color principal de tu marca */
+  text-align: center;
+  padding: 80px 20px;
+  border-radius: 0 0 40px 40px; /* mantiene el borde redondeado */
+  box-shadow: inset 0 0 60px rgba(0,0,0,0.05); /* efecto sutil de profundidad */
+}
+
+.qs-hero h1 {
+  font-size: 48px;
+  font-weight: 800;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.1); /* efecto de sombra suave */
+}
+
+.qs-hero p {
+  font-size: 20px;
+  margin-top: 10px;
+  opacity: 0.9;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.08); /* sombra ligera en el texto */
+}
+
+/* CEO SECTION */
+.qs-ceo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  padding: 70px 10%;
+  flex-wrap: wrap;
+}
+
+.qs-ceo-img img {
+  width: 280px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.25);
+  transition: transform 0.4s;
+}
+
+.qs-ceo-img img:hover {
+  transform: scale(1.05);
+}
+
+.qs-ceo-text h2 {
+  font-size: 34px;
+  color: #bf208a;
+}
+
+.qs-ceo-text h4 {
+  font-size: 20px;
+  color: #333;
+  opacity: 0.8;
+  margin-bottom: 10px;
+}
+
+.qs-ceo-text p {
+  max-width: 450px;
+  line-height: 1.6;
+}
+
+/* GRID DE BLOQUES */
+.qs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  padding: 60px 10%;
+}
+
+.qs-card {
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.qs-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.qs-card h3 {
+  color: #bf208a;
+  font-size: 24px;
+  margin-bottom: 10px;
+  text-align: center; /* centraliza los títulos */
+}
+
+/* VALORES */
+.qs-valores {
+  padding: 60px 10%;
+  text-align: center;
+}
+
+.qs-valores h2 {
+  color: #bf208a;
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.qs-valores-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.qs-valor {
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.qs-valor:hover {
+  transform: scale(1.05);
+}
+
+.qs-valor h4 {
+  color: #bf208a;
+  font-size: 20px;
+  text-align: center;
+}
+
+/* DIFERENCIADORES */
+.qs-diferenciadores {
+  padding: 70px 10%;
+}
+
+.qs-diferenciadores h2 {
+  font-size: 34px;
+  color: #bf208a;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.qs-diferenciadores ul li {
+  margin-bottom: 12px;
+  font-size: 18px;
+  line-height: 1.6;
+}

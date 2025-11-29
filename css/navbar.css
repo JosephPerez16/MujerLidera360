@@ -13,7 +13,7 @@ nav {
   width: 90%;
   max-width: 1200px;
   height: 70px;
-  margin: 20px auto;
+  margin: 4px auto;
   background-color: #bf208a;
   border-radius: 12px;
   display: flex;
@@ -21,7 +21,7 @@ nav {
   align-items: center;
   padding: 0 40px;
   position: fixed;
-  top: 20px;
+  top: 0px;
   left: 0;
   right: 0;
   z-index: 1000;

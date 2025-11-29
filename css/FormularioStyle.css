@@ -1,75 +1,53 @@
-.hero-image-container {
-  position: relative;
-  top: 70px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
+/* ===========================
+   ESTILOS DEL FORMULARIO
+   =========================== */
 
-.hero-image-glow {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(135deg, #fc157e, #af51af, #6c93f4);
-  border-radius: 1.5rem;
-  opacity: 0.5;
-  filter: blur(3rem);
-  animation: glow 3s ease-in-out infinite alternate;
-}
-
-.hero-image {
-  position: relative;
-  z-index: 10;
-  width: 150px;
-  height: auto;
-  border-radius: 1rem;
-  box-shadow: 0 10px 30px rgba(252, 21, 126, 0.3);
-  transition: all 0.4s ease;
-
-  margin-bottom: 20px;
-}
-
-.hero-image:hover {
-  transform: scale(1.05);
-  box-shadow: 0 0 40px rgba(252, 21, 126, 0.5);
-}
-
+/* Contenedor del formulario */
 .contenedor {
+  position: relative;
   max-width: 700px;
-  margin: 50px auto;
-  margin-top: 50px;
-  padding: 20px;
+  margin: 80px auto;
+  padding: 40px;
+  text-align: center;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  z-index: 1;
+  overflow: hidden;
+}
+
+/* Glow detrás del formulario */
+.contenedor::before {
+  content: "";
+  position: absolute;
+  top: -30px;
+  left: -30px;
+  right: -30px;
+  bottom: -30px;
+  background: linear-gradient(135deg, #fc157e, #af51af, #6c93f4);
+  border-radius: 25px;
+  filter: blur(50px);
+  opacity: 0.6;
+  z-index: -1;
+  animation: glow 6s ease-in-out infinite alternate;
+}
+
+/* Título del formulario */
+.text-form {
+  font-size: 2rem;
+  color: var(--primary);
+  margin-bottom: 1rem;
   text-align: center;
 }
 
-.grid-botones {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 15px;
-  margin-top: 30px;
-}
-
-button {
-  padding: 15px;
-  font-size: 18px;
-  cursor: pointer;
-  border-radius: 10px;
-  border: none;
-  background-color: #fc157e;
-  color: white;
-  transition: transform 0.2s, background 0.3s;
-}
-
-button:hover {
-  background-color: #fc157e;
-  transform: scale(1.05);
-}
-
+/* Formulario */
 .form-contacto {
   display: flex;
   flex-direction: column;
   gap: 15px;
 }
 
+/* Inputs y textarea */
 .form-contacto input,
 .form-contacto textarea {
   padding: 12px;
@@ -83,6 +61,7 @@ button:hover {
   min-height: 120px;
 }
 
+/* Botón del formulario */
 .form-contacto button {
   background: #fc157e;
   color: white;
@@ -99,42 +78,7 @@ button:hover {
   transform: scale(1.05);
 }
 
-.text-form {
-  font-size: 2rem;
-  color: var(--primary);
-  margin-bottom: 1rem;
-  text-align: center;
-}
-/* Contenedor del formulario con glow */
-.contenedor {
-  position: relative;
-  max-width: 700px;
-  margin: 80px auto;
-  padding: 40px;
-  text-align: center;
-  border-radius: 20px;
-  background: rgba(255, 255, 255, 0.9); /* blanco translúcido */
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
-  z-index: 1; /* asegura que el formulario esté sobre el glow */
-  overflow: hidden; /* evita que el glow se salga demasiado */
-}
-
-/* Glow detrás */
-.contenedor::before {
-  content: "";
-  position: absolute;
-  top: -30px;
-  left: -30px;
-  right: -30px;
-  bottom: -30px;
-  background: linear-gradient(135deg, #fc157e, #af51af, #6c93f4);
-  border-radius: 25px;
-  filter: blur(50px);
-  opacity: 0.6;
-  z-index: -1; /* se queda detrás del contenido */
-  animation: glow 6s ease-in-out infinite alternate;
-}
-
+/* Animación del glow */
 @keyframes glow {
   0% {
     opacity: 0.5;

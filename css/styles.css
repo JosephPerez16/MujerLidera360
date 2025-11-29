@@ -226,6 +226,7 @@ h6 {
   position: relative;
   z-index: 10;
   width: 300px;
+  max-width: 100%;  /* tamaño máximo deseado */
   height: auto;
   border-radius: 1rem;
   box-shadow: 0 10px 30px rgba(252, 21, 126, 0.3);
